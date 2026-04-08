@@ -9,6 +9,7 @@ module.exports = {
     extend: {
       colors: {
         gold: {
+          300: '#fde047', // Tambahin ini (warna kuning terang)
           400: '#facc15',
           500: '#eab308',
           600: '#ca8a04',
